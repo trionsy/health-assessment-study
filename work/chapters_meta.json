@@ -1,0 +1,461 @@
+{
+  "sourcePdf": "E:\\WeChatArchive_2026\\xwechat_files\\wxid_hm8hjjgtt2y412_94ca\\msg\\file\\2026-12\\健康评估学习指导与习题集(1).pdf",
+  "totalPages": 112,
+  "extractor": "PyMuPDF 1.28.0; page.get_text('text', sort=True)",
+  "encoding": "UTF-8",
+  "pageMarker": "=== PAGE N ===",
+  "emptyTextPages": [],
+  "lowTextPages": [
+    {
+      "page": 14,
+      "charCount": 9
+    },
+    {
+      "page": 33,
+      "charCount": 67
+    },
+    {
+      "page": 87,
+      "charCount": 45
+    },
+    {
+      "page": 112,
+      "charCount": 49
+    }
+  ],
+  "garbledPages": [],
+  "imagePages": [],
+  "chapterCount": 10,
+  "estimatedTotalQuestions": 801,
+  "chapters": [
+    {
+      "id": "ch01",
+      "number": 1,
+      "title": "绪论",
+      "shortTitle": "绪论",
+      "startPage": 1,
+      "endPage": 4,
+      "pageCount": 4,
+      "charCount": 2661,
+      "rawFile": "work/raw_chapters/ch01.txt",
+      "sections": {
+        "contentSummary": true,
+        "keyDifficulties": true,
+        "exercises": true,
+        "answerKey": true,
+        "formats": [
+          "A1",
+          "TERM",
+          "BLANK",
+          "SHORT"
+        ],
+        "rawSectionTitles": {
+          "A1": "（一）A1 型题",
+          "TERM": "二、名词解释",
+          "BLANK": "三、填空题",
+          "SHORT": "四、简答题"
+        },
+        "questionCounts": {
+          "A1": 7,
+          "TERM": 3,
+          "BLANK": 5,
+          "SHORT": 2
+        },
+        "estimatedTotal": 17
+      }
+    },
+    {
+      "id": "ch02",
+      "number": 2,
+      "title": "健康评估的方法",
+      "shortTitle": "评估方法",
+      "startPage": 5,
+      "endPage": 14,
+      "pageCount": 10,
+      "charCount": 6982,
+      "rawFile": "work/raw_chapters/ch02.txt",
+      "sections": {
+        "contentSummary": true,
+        "keyDifficulties": true,
+        "exercises": true,
+        "answerKey": true,
+        "formats": [
+          "A1",
+          "A2",
+          "B",
+          "TERM",
+          "BLANK",
+          "SHORT"
+        ],
+        "rawSectionTitles": {
+          "A1": "（一）A1 型题",
+          "A2": "（二）A2 型题",
+          "B": "（三）B 型题",
+          "TERM": "二、名词解释",
+          "BLANK": "三、填空题",
+          "SHORT": "四、简答题"
+        },
+        "questionCounts": {
+          "A1": 30,
+          "A2": 10,
+          "B": 5,
+          "TERM": 6,
+          "BLANK": 6,
+          "SHORT": 4
+        },
+        "estimatedTotal": 61
+      }
+    },
+    {
+      "id": "ch03",
+      "number": 3,
+      "title": "护理诊断与思维",
+      "shortTitle": "护理诊断",
+      "startPage": 15,
+      "endPage": 22,
+      "pageCount": 8,
+      "charCount": 6290,
+      "rawFile": "work/raw_chapters/ch03.txt",
+      "sections": {
+        "contentSummary": true,
+        "keyDifficulties": true,
+        "exercises": true,
+        "answerKey": true,
+        "formats": [
+          "A1",
+          "A2",
+          "TERM",
+          "BLANK",
+          "SHORT",
+          "CASE"
+        ],
+        "rawSectionTitles": {
+          "A1": "（一）A1 型题",
+          "A2": "（二）A2 型题",
+          "TERM": "二、名词解释",
+          "BLANK": "三、填空题",
+          "SHORT": "四、简答题",
+          "CASE": "五、论述题"
+        },
+        "questionCounts": {
+          "A1": 25,
+          "A2": 5,
+          "TERM": 3,
+          "BLANK": 7,
+          "SHORT": 3,
+          "CASE": 1
+        },
+        "estimatedTotal": 44
+      }
+    },
+    {
+      "id": "ch04",
+      "number": 4,
+      "title": "常见症状评估",
+      "shortTitle": "常见症状",
+      "startPage": 23,
+      "endPage": 37,
+      "pageCount": 15,
+      "charCount": 10402,
+      "rawFile": "work/raw_chapters/ch04.txt",
+      "sections": {
+        "contentSummary": true,
+        "keyDifficulties": true,
+        "exercises": true,
+        "answerKey": true,
+        "formats": [
+          "A1",
+          "A2",
+          "B",
+          "TERM",
+          "BLANK",
+          "SHORT",
+          "CASE"
+        ],
+        "rawSectionTitles": {
+          "A1": "（一）A1 型题",
+          "A2": "（二）A2 型题",
+          "B": "（三）B 型题",
+          "TERM": "二、名词解释",
+          "BLANK": "三、填空题",
+          "SHORT": "四、简答题",
+          "CASE": "五、论述题"
+        },
+        "questionCounts": {
+          "A1": 55,
+          "A2": 5,
+          "B": 20,
+          "TERM": 10,
+          "BLANK": 8,
+          "SHORT": 3,
+          "CASE": 1
+        },
+        "estimatedTotal": 102
+      }
+    },
+    {
+      "id": "ch05",
+      "number": 5,
+      "title": "身体评估",
+      "shortTitle": "身体评估",
+      "startPage": 38,
+      "endPage": 66,
+      "pageCount": 29,
+      "charCount": 23172,
+      "rawFile": "work/raw_chapters/ch05.txt",
+      "sections": {
+        "contentSummary": true,
+        "keyDifficulties": true,
+        "exercises": true,
+        "answerKey": true,
+        "formats": [
+          "A1",
+          "A2",
+          "B",
+          "TERM",
+          "BLANK",
+          "SHORT",
+          "CASE"
+        ],
+        "rawSectionTitles": {
+          "A1": "（一）A1 型题",
+          "A2": "（二）A2 型题",
+          "B": "（三）B 型题",
+          "TERM": "二、名词解释",
+          "BLANK": "三、填空题",
+          "SHORT": "四、简答题",
+          "CASE": "五、论述题"
+        },
+        "questionCounts": {
+          "A1": 125,
+          "A2": 23,
+          "B": 59,
+          "TERM": 19,
+          "BLANK": 20,
+          "SHORT": 10,
+          "CASE": 4
+        },
+        "estimatedTotal": 260
+      }
+    },
+    {
+      "id": "ch06",
+      "number": 6,
+      "title": "心理评估与社会评估",
+      "shortTitle": "心理与社会",
+      "startPage": 67,
+      "endPage": 71,
+      "pageCount": 5,
+      "charCount": 3807,
+      "rawFile": "work/raw_chapters/ch06.txt",
+      "sections": {
+        "contentSummary": true,
+        "keyDifficulties": true,
+        "exercises": true,
+        "answerKey": true,
+        "formats": [
+          "A1",
+          "A2",
+          "B",
+          "TERM",
+          "BLANK",
+          "SHORT",
+          "CASE"
+        ],
+        "rawSectionTitles": {
+          "A1": "（一）A1 型题",
+          "A2": "（二）A2 型题",
+          "B": "（三）B 型题",
+          "TERM": "二、名词解释",
+          "BLANK": "三、填空题",
+          "SHORT": "四、简答题",
+          "CASE": "五、论述题"
+        },
+        "questionCounts": {
+          "A1": 12,
+          "A2": 3,
+          "B": 6,
+          "TERM": 3,
+          "BLANK": 4,
+          "SHORT": 3,
+          "CASE": 1
+        },
+        "estimatedTotal": 32
+      }
+    },
+    {
+      "id": "ch07",
+      "number": 7,
+      "title": "实验室检查",
+      "shortTitle": "实验室检查",
+      "startPage": 72,
+      "endPage": 87,
+      "pageCount": 16,
+      "charCount": 12153,
+      "rawFile": "work/raw_chapters/ch07.txt",
+      "sections": {
+        "contentSummary": true,
+        "keyDifficulties": true,
+        "exercises": true,
+        "answerKey": true,
+        "formats": [
+          "A1",
+          "A2",
+          "B",
+          "TERM",
+          "BLANK",
+          "SHORT",
+          "CASE"
+        ],
+        "rawSectionTitles": {
+          "A1": "（一）A1 型题",
+          "A2": "（二）A2 型题",
+          "B": "（三）B 型题",
+          "TERM": "二、名词解释",
+          "BLANK": "三、填空题",
+          "SHORT": "四、简答题",
+          "CASE": "五、病例分析"
+        },
+        "questionCounts": {
+          "A1": 47,
+          "A2": 9,
+          "B": 22,
+          "TERM": 12,
+          "BLANK": 13,
+          "SHORT": 7,
+          "CASE": 1
+        },
+        "estimatedTotal": 111
+      }
+    },
+    {
+      "id": "ch08",
+      "number": 8,
+      "title": "心电图检查",
+      "shortTitle": "心电图",
+      "startPage": 88,
+      "endPage": 100,
+      "pageCount": 13,
+      "charCount": 10904,
+      "rawFile": "work/raw_chapters/ch08.txt",
+      "sections": {
+        "contentSummary": true,
+        "keyDifficulties": true,
+        "exercises": true,
+        "answerKey": true,
+        "formats": [
+          "A1",
+          "A2",
+          "B",
+          "TERM",
+          "BLANK",
+          "SHORT"
+        ],
+        "rawSectionTitles": {
+          "A1": "（一）A1 型题",
+          "A2": "（二）A2 型题",
+          "B": "（三）B 型题",
+          "TERM": "二、名词解释",
+          "BLANK": "三、填空题",
+          "SHORT": "四、简答题"
+        },
+        "questionCounts": {
+          "A1": 54,
+          "A2": 8,
+          "B": 29,
+          "TERM": 7,
+          "BLANK": 6,
+          "SHORT": 8
+        },
+        "estimatedTotal": 112
+      }
+    },
+    {
+      "id": "ch09",
+      "number": 9,
+      "title": "影像诊断学",
+      "shortTitle": "影像诊断",
+      "startPage": 101,
+      "endPage": 108,
+      "pageCount": 8,
+      "charCount": 5805,
+      "rawFile": "work/raw_chapters/ch09.txt",
+      "sections": {
+        "contentSummary": true,
+        "keyDifficulties": true,
+        "exercises": true,
+        "answerKey": true,
+        "formats": [
+          "A1",
+          "A2",
+          "B",
+          "TERM",
+          "BLANK",
+          "SHORT",
+          "CASE"
+        ],
+        "rawSectionTitles": {
+          "A1": "（一）A1 型题",
+          "A2": "（二）A2 型题",
+          "B": "（三）B 型题",
+          "TERM": "二、名词解释",
+          "BLANK": "三、填空题",
+          "SHORT": "四、简答题",
+          "CASE": "五、论述题"
+        },
+        "questionCounts": {
+          "A1": 30,
+          "A2": 3,
+          "B": 6,
+          "TERM": 3,
+          "BLANK": 5,
+          "SHORT": 3,
+          "CASE": 3
+        },
+        "estimatedTotal": 53
+      }
+    },
+    {
+      "id": "ch10",
+      "number": 10,
+      "title": "健康评估记录",
+      "shortTitle": "评估记录",
+      "startPage": 109,
+      "endPage": 112,
+      "pageCount": 4,
+      "charCount": 2312,
+      "rawFile": "work/raw_chapters/ch10.txt",
+      "sections": {
+        "contentSummary": true,
+        "keyDifficulties": true,
+        "exercises": true,
+        "answerKey": true,
+        "formats": [
+          "A1",
+          "A2",
+          "TERM",
+          "BLANK",
+          "SHORT",
+          "CASE"
+        ],
+        "rawSectionTitles": {
+          "A1": "（一）A1 型题",
+          "A2": "（二）A2 型题",
+          "TERM": "二、名词解释",
+          "BLANK": "三、填空题",
+          "SHORT": "四、简答题",
+          "CASE": "五、论述题"
+        },
+        "questionCounts": {
+          "A1": 2,
+          "A2": 1,
+          "TERM": 1,
+          "BLANK": 2,
+          "SHORT": 2,
+          "CASE": 1
+        },
+        "estimatedTotal": 9
+      }
+    }
+  ]
+}

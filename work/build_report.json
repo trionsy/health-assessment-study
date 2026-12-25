@@ -1,0 +1,259 @@
+{
+  "builtAt": "2026-12-25 19:28:30",
+  "chaptersDir": "E:\\01 课程学习与作业\\健康评估复习站\\work\\chapters_json",
+  "outJs": "E:\\01 课程学习与作业\\健康评估复习站\\data\\site_data.js",
+  "chapterCount": 10,
+  "totalQuestions": 801,
+  "totalKeyQuestions": 236,
+  "typeCounts": {
+    "A1": 386,
+    "TERM": 67,
+    "BLANK": 77,
+    "SHORT": 45,
+    "A2": 67,
+    "B": 147,
+    "CASE": 12
+  },
+  "chapters": [
+    {
+      "id": "ch01",
+      "number": 1,
+      "title": "绪论",
+      "shortTitle": "绪论",
+      "sprintDay": 1,
+      "questionCount": 17,
+      "keyQuestionCount": 5,
+      "typeCounts": {
+        "A1": 7,
+        "TERM": 3,
+        "BLANK": 5,
+        "SHORT": 2
+      },
+      "summaryCount": 4,
+      "keyDifficultyCount": 4,
+      "quickTableCount": 2
+    },
+    {
+      "id": "ch02",
+      "number": 2,
+      "title": "健康评估的方法",
+      "shortTitle": "评估方法",
+      "sprintDay": 1,
+      "questionCount": 61,
+      "keyQuestionCount": 18,
+      "typeCounts": {
+        "A1": 30,
+        "A2": 10,
+        "B": 5,
+        "TERM": 6,
+        "BLANK": 6,
+        "SHORT": 4
+      },
+      "summaryCount": 4,
+      "keyDifficultyCount": 4,
+      "quickTableCount": 3
+    },
+    {
+      "id": "ch03",
+      "number": 3,
+      "title": "护理诊断与思维",
+      "shortTitle": "护理诊断",
+      "sprintDay": 1,
+      "questionCount": 44,
+      "keyQuestionCount": 14,
+      "typeCounts": {
+        "A1": 25,
+        "A2": 5,
+        "TERM": 3,
+        "BLANK": 7,
+        "SHORT": 3,
+        "CASE": 1
+      },
+      "summaryCount": 4,
+      "keyDifficultyCount": 4,
+      "quickTableCount": 3
+    },
+    {
+      "id": "ch04",
+      "number": 4,
+      "title": "常见症状评估",
+      "shortTitle": "常见症状",
+      "sprintDay": 1,
+      "questionCount": 102,
+      "keyQuestionCount": 30,
+      "typeCounts": {
+        "A1": 55,
+        "A2": 5,
+        "B": 20,
+        "TERM": 10,
+        "BLANK": 8,
+        "SHORT": 3,
+        "CASE": 1
+      },
+      "summaryCount": 4,
+      "keyDifficultyCount": 7,
+      "quickTableCount": 5
+    },
+    {
+      "id": "ch05",
+      "number": 5,
+      "title": "身体评估",
+      "shortTitle": "身体评估",
+      "sprintDay": 2,
+      "questionCount": 261,
+      "keyQuestionCount": 78,
+      "typeCounts": {
+        "A1": 125,
+        "A2": 23,
+        "B": 59,
+        "TERM": 19,
+        "BLANK": 21,
+        "SHORT": 10,
+        "CASE": 4
+      },
+      "summaryCount": 7,
+      "keyDifficultyCount": 8,
+      "quickTableCount": 6
+    },
+    {
+      "id": "ch06",
+      "number": 6,
+      "title": "心理评估与社会评估",
+      "shortTitle": "心理社会评估",
+      "sprintDay": 2,
+      "questionCount": 32,
+      "keyQuestionCount": 9,
+      "typeCounts": {
+        "A1": 12,
+        "A2": 3,
+        "B": 6,
+        "TERM": 3,
+        "BLANK": 4,
+        "SHORT": 3,
+        "CASE": 1
+      },
+      "summaryCount": 2,
+      "keyDifficultyCount": 4,
+      "quickTableCount": 2
+    },
+    {
+      "id": "ch07",
+      "number": 7,
+      "title": "实验室检查",
+      "shortTitle": "实验室检查",
+      "sprintDay": 3,
+      "questionCount": 111,
+      "keyQuestionCount": 32,
+      "typeCounts": {
+        "A1": 47,
+        "A2": 9,
+        "B": 22,
+        "TERM": 12,
+        "BLANK": 13,
+        "SHORT": 7,
+        "CASE": 1
+      },
+      "summaryCount": 6,
+      "keyDifficultyCount": 7,
+      "quickTableCount": 4
+    },
+    {
+      "id": "ch08",
+      "number": 8,
+      "title": "心电图检查",
+      "shortTitle": "心电图",
+      "sprintDay": 3,
+      "questionCount": 111,
+      "keyQuestionCount": 32,
+      "typeCounts": {
+        "A1": 53,
+        "A2": 8,
+        "B": 29,
+        "TERM": 7,
+        "BLANK": 6,
+        "SHORT": 8
+      },
+      "summaryCount": 5,
+      "keyDifficultyCount": 8,
+      "quickTableCount": 5
+    },
+    {
+      "id": "ch09",
+      "number": 9,
+      "title": "影像诊断学",
+      "shortTitle": "影像诊断",
+      "sprintDay": 3,
+      "questionCount": 53,
+      "keyQuestionCount": 15,
+      "typeCounts": {
+        "A1": 30,
+        "A2": 3,
+        "B": 6,
+        "TERM": 3,
+        "BLANK": 5,
+        "SHORT": 3,
+        "CASE": 3
+      },
+      "summaryCount": 5,
+      "keyDifficultyCount": 7,
+      "quickTableCount": 3
+    },
+    {
+      "id": "ch10",
+      "number": 10,
+      "title": "健康评估记录",
+      "shortTitle": "评估记录",
+      "sprintDay": 3,
+      "questionCount": 9,
+      "keyQuestionCount": 3,
+      "typeCounts": {
+        "A1": 2,
+        "A2": 1,
+        "TERM": 1,
+        "BLANK": 2,
+        "SHORT": 2,
+        "CASE": 1
+      },
+      "summaryCount": 2,
+      "keyDifficultyCount": 2,
+      "quickTableCount": 1
+    }
+  ],
+  "sprintPlanSummary": [
+    {
+      "day": 1,
+      "chapterIds": [
+        "ch01",
+        "ch02",
+        "ch03",
+        "ch04"
+      ],
+      "questionCount": 224,
+      "keyQuestionCount": 67
+    },
+    {
+      "day": 2,
+      "chapterIds": [
+        "ch05",
+        "ch06"
+      ],
+      "questionCount": 293,
+      "keyQuestionCount": 87
+    },
+    {
+      "day": 3,
+      "chapterIds": [
+        "ch07",
+        "ch08",
+        "ch09",
+        "ch10"
+      ],
+      "questionCount": 284,
+      "keyQuestionCount": 82
+    }
+  ],
+  "errorCount": 0,
+  "warningCount": 0,
+  "errors": [],
+  "warnings": []
+}

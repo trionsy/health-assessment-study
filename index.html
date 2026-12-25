@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f766e">
+  <meta name="description" content="《健康评估》期末3天冲刺复习与全题库互动刷题工作台：冲刺计划、知识点速查、名词解释抽认卡、重点母题、全题库刷题与模拟自测。">
+  <title>《健康评估》期末3天冲刺复习站</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="shell header-bar">
+      <a class="brand" href="#dashboard" id="brandHome" aria-label="返回3天冲刺总览">
+        <span class="brand-mark" aria-hidden="true">✚</span>
+        <span class="brand-text">
+          <strong id="siteTitle">健康评估</strong>
+          <small>期末3天冲刺 · 互动刷题工作台</small>
+        </span>
+      </a>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="主导航">
+        <button class="nav-tab active" data-view="dashboard" type="button">
+          <span class="nav-idx">01</span><span>3天冲刺总览</span>
+        </button>
+        <button class="nav-tab" data-view="study" type="button">
+          <span class="nav-idx">02</span><span>知识点速查</span>
+        </button>
+        <button class="nav-tab" data-view="key" type="button">
+          <span class="nav-idx">03</span><span>典型重点题</span>
+        </button>
+        <button class="nav-tab" data-view="bank" type="button">
+          <span class="nav-idx">04</span><span>全部综合题库</span>
+        </button>
+      </nav>
+
+      <div class="header-actions">
+        <span class="header-pill" id="examCountdownPill">3天冲刺</span>
+        <button class="btn btn-ghost btn-sm" id="headerCollapseBtn" type="button" aria-expanded="true" title="一键收起/展开顶部导航栏">
+          <span class="collapse-chevron" aria-hidden="true">▲</span>
+          <span class="collapse-label">收起顶部</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="header-collapsed-bar shell" id="headerCollapsedBar" aria-hidden="true">
+      <span class="collapsed-brand">✚ <strong>健康评估</strong></span>
+      <div class="collapsed-tabs" role="tablist" aria-label="快捷切换视图">
+        <button class="mini-tab active" data-view="dashboard" type="button">总览</button>
+        <button class="mini-tab" data-view="study" type="button">知识点</button>
+        <button class="mini-tab" data-view="key" type="button">重点题</button>
+        <button class="mini-tab" data-view="bank" type="button">全题库</button>
+      </div>
+      <button class="btn btn-ghost btn-xs" id="headerExpandBtn" type="button" title="展开顶部导航栏">
+        <span aria-hidden="true">▼</span> 展开顶部
+      </button>
+    </div>
+  </header>
+
+  <main id="main" class="shell main-content" tabindex="-1"></main>
+
+  <footer class="shell site-footer">
+    <span>✚ 《健康评估》期末冲刺复习站 · 本地进度自动保存</span>
+    <span id="footerMeta"></span>
+  </footer>
+
+  <dialog id="appDialog" class="app-dialog" aria-labelledby="dialogTitle">
+    <div id="dialogContent"></div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <input type="file" id="importFileInput" accept=".json,application/json" hidden>
+
+  <noscript>
+    <div class="shell no-script">请启用 JavaScript 后使用《健康评估》复习与刷题功能。</div>
+  </noscript>
+
+  <script src="data/site_data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
