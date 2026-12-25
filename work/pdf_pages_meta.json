@@ -1,0 +1,70 @@
+{
+  "totalPages": 112,
+  "pathTemplate": "slides/p{page}.webp",
+  "padLength": 3,
+  "format": "webp",
+  "chapters": {
+    "ch01": {
+      "startPage": 1,
+      "endPage": 4,
+      "answerStartPage": 3
+    },
+    "ch02": {
+      "startPage": 5,
+      "endPage": 14,
+      "answerStartPage": 12
+    },
+    "ch03": {
+      "startPage": 15,
+      "endPage": 22,
+      "answerStartPage": 20
+    },
+    "ch04": {
+      "startPage": 23,
+      "endPage": 37,
+      "answerStartPage": 34
+    },
+    "ch05": {
+      "startPage": 38,
+      "endPage": 66,
+      "answerStartPage": 59
+    },
+    "ch06": {
+      "startPage": 67,
+      "endPage": 71,
+      "answerStartPage": 70
+    },
+    "ch07": {
+      "startPage": 72,
+      "endPage": 87,
+      "answerStartPage": 83
+    },
+    "ch08": {
+      "startPage": 88,
+      "endPage": 100,
+      "answerStartPage": 98
+    },
+    "ch09": {
+      "startPage": 101,
+      "endPage": 108,
+      "answerStartPage": 106
+    },
+    "ch10": {
+      "startPage": 109,
+      "endPage": 112,
+      "answerStartPage": 110
+    }
+  },
+  "chapterAnswerPages": {
+    "ch01": 3,
+    "ch02": 12,
+    "ch03": 20,
+    "ch04": 34,
+    "ch05": 59,
+    "ch06": 70,
+    "ch07": 83,
+    "ch08": 98,
+    "ch09": 106,
+    "ch10": 110
+  }
+}

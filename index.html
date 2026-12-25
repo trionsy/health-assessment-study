@@ -23,16 +23,19 @@
 
       <nav class="primary-nav" id="primaryNav" aria-label="主导航">
         <button class="nav-tab active" data-view="dashboard" type="button">
-          <span class="nav-idx">01</span><span>3天冲刺总览</span>
+          <span class="nav-idx">01</span><span>冲刺总览</span>
         </button>
         <button class="nav-tab" data-view="study" type="button">
-          <span class="nav-idx">02</span><span>知识点速查</span>
+          <span class="nav-idx">02</span><span>知识点</span>
+        </button>
+        <button class="nav-tab" data-view="cram" type="button">
+          <span class="nav-idx">03</span><span>救命总表</span>
         </button>
         <button class="nav-tab" data-view="key" type="button">
-          <span class="nav-idx">03</span><span>典型重点题</span>
+          <span class="nav-idx">04</span><span>重点题</span>
         </button>
         <button class="nav-tab" data-view="bank" type="button">
-          <span class="nav-idx">04</span><span>全部综合题库</span>
+          <span class="nav-idx">05</span><span>全题库</span>
         </button>
       </nav>
 
@@ -50,6 +53,7 @@
       <div class="collapsed-tabs" role="tablist" aria-label="快捷切换视图">
         <button class="mini-tab active" data-view="dashboard" type="button">总览</button>
         <button class="mini-tab" data-view="study" type="button">知识点</button>
+        <button class="mini-tab" data-view="cram" type="button">救命总表</button>
         <button class="mini-tab" data-view="key" type="button">重点题</button>
         <button class="mini-tab" data-view="bank" type="button">全题库</button>
       </div>
@@ -69,6 +73,8 @@
   <dialog id="appDialog" class="app-dialog" aria-labelledby="dialogTitle">
     <div id="dialogContent"></div>
   </dialog>
+
+  <div id="pdfLightbox" class="pdf-lightbox" hidden role="dialog" aria-modal="true" aria-label="原书原页预览"></div>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <input type="file" id="importFileInput" accept=".json,application/json" hidden>

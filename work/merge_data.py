@@ -21,6 +21,8 @@ from typing import Any
 ROOT_DIR = Path(__file__).resolve().parent.parent
 DEFAULT_CHAPTERS_DIR = ROOT_DIR / "work" / "chapters_json"
 DEFAULT_SPRINT_PLAN = ROOT_DIR / "work" / "sprint_plan.json"
+DEFAULT_CRAM_SHEET = ROOT_DIR / "work" / "cram_sheet.json"
+DEFAULT_PDF_PAGES_META = ROOT_DIR / "work" / "pdf_pages_meta.json"
 DEFAULT_OUT_JS = ROOT_DIR / "data" / "site_data.js"
 DEFAULT_OUT_REPORT = ROOT_DIR / "work" / "build_report.json"
 
@@ -219,6 +221,18 @@ def validate_chapter(
         if sp is not None and (not isinstance(sp, int) or sp < 1):
             warnings.append(f"{q_label} 'sourcePage' should be a positive integer, got {sp!r}")
 
+        if "errata" in q and q["errata"] is not None:
+            err_obj = q["errata"]
+            if not isinstance(err_obj, dict):
+                errors.append(f"{q_label} 'errata' must be an object when present")
+            else:
+                ba = err_obj.get("bookAnswer")
+                nt = err_obj.get("note")
+                if not isinstance(ba, str) or not ba.strip():
+                    errors.append(f"{q_label} 'errata.bookAnswer' must be a non-empty string")
+                if not isinstance(nt, str) or not nt.strip():
+                    errors.append(f"{q_label} 'errata.note' must be a non-empty string")
+
     stats = {
         "id": ch_id,
         "number": ch.get("number"),
@@ -308,10 +322,63 @@ def build_sprint_plan(
     return sprint_plan
 
 
+def collect_errata_list(chapters: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Aggregate all questions carrying an 'errata' object across all chapters."""
+    errata_list: list[dict[str, Any]] = []
+    for ch in chapters:
+        ch_id = ch.get("id", "")
+        ch_title = f"第{ch.get('number', '?')}章 {ch.get('title', '')}"
+        for q in ch.get("questions", []):
+            if not isinstance(q, dict):
+                continue
+            err_obj = q.get("errata")
+            if not isinstance(err_obj, dict):
+                continue
+            stem = str(q.get("stem", "")).strip().replace("\n", " ")
+            stem_preview = stem if len(stem) <= 60 else stem[:57] + "..."
+            errata_list.append(
+                {
+                    "questionId": q.get("id", ""),
+                    "chapterId": ch_id,
+                    "chapterTitle": ch_title,
+                    "number": q.get("number"),
+                    "typeLabel": q.get("typeLabel", ""),
+                    "stemPreview": stem_preview,
+                    "bookAnswer": err_obj.get("bookAnswer", ""),
+                    "correctedAnswer": q.get("answer", ""),
+                    "note": err_obj.get("note", ""),
+                    "sourcePage": q.get("sourcePage"),
+                }
+            )
+    return errata_list
+
+
+def load_optional_json(
+    path: Path,
+    label: str,
+    errors: list[str],
+    default: dict[str, Any],
+) -> dict[str, Any]:
+    """Load an optional JSON object file if it exists, otherwise return default."""
+    if not path.exists():
+        return default
+    try:
+        loaded = json.loads(path.read_text(encoding="utf-8"))
+    except Exception as exc:
+        errors.append(f"[{path.name}] JSON parse error ({label}): {exc}")
+        return default
+    if not isinstance(loaded, dict):
+        errors.append(f"[{path.name}] Root JSON value for {label} must be an object")
+        return default
+    return loaded
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Merge and validate 健康评估 chapter JSON files.")
     parser.add_argument("--chapters-dir", type=Path, default=DEFAULT_CHAPTERS_DIR)
     parser.add_argument("--sprint-plan", type=Path, default=DEFAULT_SPRINT_PLAN)
+    parser.add_argument("--cram-sheet", type=Path, default=DEFAULT_CRAM_SHEET)
+    parser.add_argument("--pdf-pages-meta", type=Path, default=DEFAULT_PDF_PAGES_META)
     parser.add_argument("--out-js", type=Path, default=DEFAULT_OUT_JS)
     parser.add_argument("--out-report", type=Path, default=DEFAULT_OUT_REPORT)
     parser.add_argument("--strict", action="store_true", help="Exit with code 1 if validation errors occur.")
@@ -350,6 +417,21 @@ def main() -> int:
     per_chapter_stats.sort(key=lambda s: (s.get("number") or 999, s.get("id", "")))
 
     sprint_plan = build_sprint_plan(chapters, args.sprint_plan)
+    errata_list = collect_errata_list(chapters)
+    cram_sheet = load_optional_json(args.cram_sheet, "cramSheet", all_errors, {})
+    pdf_pages = load_optional_json(args.pdf_pages_meta, "pdfPages", all_errors, {})
+
+    cram_item_count = 0
+    if cram_sheet:
+        cats = cram_sheet.get("categories")
+        if not isinstance(cats, list):
+            all_errors.append(f"[{args.cram_sheet.name}] 'categories' must be a list")
+        else:
+            for c_idx, cat in enumerate(cats):
+                if not isinstance(cat, dict) or not isinstance(cat.get("items"), list):
+                    all_errors.append(f"[{args.cram_sheet.name}] categories[{c_idx}] must be an object with 'items' list")
+                    continue
+                cram_item_count += len(cat["items"])
 
     # Aggregate global counts
     global_type_counts: dict[str, int] = {}
@@ -370,11 +452,16 @@ def main() -> int:
             "chapterCount": len(chapters),
             "questionCount": total_questions,
             "keyQuestionCount": total_key_questions,
+            "errataCount": len(errata_list),
+            "cramSheetItemCount": cram_item_count,
             "typeCounts": global_type_counts,
             "typeLabels": TYPE_LABELS,
             "builtAt": built_at,
         },
         "sprintPlan": sprint_plan,
+        "errataList": errata_list,
+        "cramSheet": cram_sheet,
+        "pdfPages": pdf_pages,
         "chapters": chapters,
     }
 
@@ -395,6 +482,9 @@ def main() -> int:
         "chapterCount": len(chapters),
         "totalQuestions": total_questions,
         "totalKeyQuestions": total_key_questions,
+        "errataCount": len(errata_list),
+        "cramSheetItemCount": cram_item_count,
+        "hasPdfPagesMeta": bool(pdf_pages),
         "typeCounts": global_type_counts,
         "chapters": per_chapter_stats,
         "sprintPlanSummary": [
@@ -419,7 +509,7 @@ def main() -> int:
 
     print(
         f"Merged {len(chapters)} chapters, {total_questions} questions "
-        f"({total_key_questions} key) -> {args.out_js}"
+        f"({total_key_questions} key, {len(errata_list)} errata, {cram_item_count} cram items) -> {args.out_js}"
     )
     print(f"Validation: {len(all_errors)} error(s), {len(all_warnings)} warning(s).")
     for err in all_errors[:20]:

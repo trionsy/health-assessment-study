@@ -1,10 +1,13 @@
 {
-  "builtAt": "2026-12-25 19:28:30",
+  "builtAt": "2026-12-25 22:03:15",
   "chaptersDir": "E:\\01 课程学习与作业\\健康评估复习站\\work\\chapters_json",
   "outJs": "E:\\01 课程学习与作业\\健康评估复习站\\data\\site_data.js",
   "chapterCount": 10,
   "totalQuestions": 801,
   "totalKeyQuestions": 236,
+  "errataCount": 29,
+  "cramSheetItemCount": 52,
+  "hasPdfPagesMeta": true,
   "typeCounts": {
     "A1": 386,
     "TERM": 67,
@@ -132,7 +135,7 @@
         "SHORT": 3,
         "CASE": 1
       },
-      "summaryCount": 2,
+      "summaryCount": 4,
       "keyDifficultyCount": 4,
       "quickTableCount": 2
     },
@@ -155,7 +158,7 @@
       },
       "summaryCount": 6,
       "keyDifficultyCount": 7,
-      "quickTableCount": 4
+      "quickTableCount": 5
     },
     {
       "id": "ch08",
