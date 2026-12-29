@@ -103,11 +103,11 @@
                 fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round"/>
 
           ${[
-            { y: 16, label: "① 患者特点", desc: "年龄 / 性别 / 高危人群（例：老年人；55岁重度吸烟男性）", bg: "#e4f3f0", bd: "#0f766e" },
-            { y: 66, label: "② 症状", desc: "主诉核心症状、演变、药物反应（例：心前区剧痛2h，硝酸甘油无效）", bg: "#fef5e3", bd: "#d97706" },
-            { y: 117, label: "③ 体征", desc: "关键阳性查体发现（例：右锁骨上质硬淋巴结；肝掌/蜘蛛痣/蛙腹）", bg: "#eff6ff", bd: "#2563eb" },
-            { y: 168, label: "④ 既往史等", desc: "慢性病史、家族史、个人危险因素（例：既往心绞痛；乙肝20年）", bg: "#f5f3ff", bd: "#7c3aed" },
-            { y: 218, label: "⑤ 辅助检查", desc: "ECG、影像、实验室关键异常（例：ST弓背抬高+cTn↑；右肺门团块影）", bg: "#fef2f2", bd: "#dc2626" }
+            { y: 16, label: "① 患者特点", desc: "（教学补充）年龄/性别/风险（例：老年人；重度吸烟男性）", bg: "#e4f3f0", bd: "#0f766e" },
+            { y: 66, label: "② 症状", desc: "（板书原话）心前区剧痛持续2h，含服硝酸甘油无效等", bg: "#fef5e3", bd: "#d97706" },
+            { y: 117, label: "③ 体征", desc: "（教学补充）右锁骨上质硬淋巴结；肝掌/蜘蛛痣/蛙腹等", bg: "#eff6ff", bd: "#2563eb" },
+            { y: 168, label: "④ 既往史等", desc: "（教学补充）慢性病史、家族史、个人危险因素", bg: "#f5f3ff", bd: "#7c3aed" },
+            { y: 218, label: "⑤ 辅助检查", desc: "（教学补充）12导联ECG、hs-cTn动态、影像与化验异常", bg: "#fef2f2", bd: "#dc2626" }
           ].map((row) => `
             <rect x="356" y="${row.y}" width="114" height="36" rx="8" fill="${row.bg}" stroke="${row.bd}" stroke-width="1.5"/>
             <text x="413" y="${row.y + 23}" text-anchor="middle" font-size="13.5" font-weight="700" fill="#163634">${row.label}</text>
@@ -163,8 +163,8 @@
           <div>
             <div class="hero-badges">
               <span class="hero-badge">✚ 期末大题冲刺</span>
-              <span class="hero-badge">老师当堂板书 100% 还原</span>
-              <span class="hero-badge">与打印版 PDF 完全同步</span>
+              <span class="hero-badge">老师板书标题逐字核对</span>
+              <span class="hero-badge">核心文字与 PDF 同步 · 含多图灯箱</span>
             </div>
             <h1>${escapeHtml(DATA.meta.title)}</h1>
             <p>${escapeHtml(DATA.meta.subtitle)}</p>
@@ -336,7 +336,7 @@
                       c.amiMethodsTable
                         ? `<div class="table-card" style="box-shadow:none;background:#fbfefd;">
                             <div class="table-card-head">
-                              <h3>📊 心肌梗死 8 大评估手段与方法优缺点对比总表（问题 5 满分答案）</h3>
+                              <h3>📊 心肌梗死 9 大评估手段与方法优缺点对比总表（问题 5 满分答案）</h3>
                               <span class="sem-badge sem-red">必背压轴表</span>
                             </div>
                             <div class="table-wrap">

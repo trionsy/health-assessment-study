@@ -34,11 +34,11 @@ def img_to_data_uri(rel_path: str) -> str:
 
 def framework_svg() -> str:
     rows = [
-        (16, "① 患者特点", "年龄 / 性别 / 高危人群（例：老年人；55岁重度吸烟男性）", "#e4f3f0", "#0f766e"),
-        (64, "② 症状", "主诉核心症状、演变、药物反应（例：心前区剧痛2h，硝酸甘油无效）", "#fef5e3", "#d97706"),
-        (112, "③ 体征", "关键阳性查体发现（例：右锁骨上质硬淋巴结；肝掌/蜘蛛痣/蛙腹）", "#eff6ff", "#2563eb"),
-        (160, "④ 既往史等", "慢性病史、家族史、个人危险因素（例：既往心绞痛；乙肝20年）", "#f5f3ff", "#7c3aed"),
-        (208, "⑤ 辅助检查", "ECG、影像、实验室关键异常（例：ST弓背抬高+cTn↑；右肺门团块影）", "#fef2f2", "#dc2626"),
+        (16, "① 患者特点", "（教学补充）年龄/性别/风险（例：老年人；重度吸烟男性）", "#e4f3f0", "#0f766e"),
+        (64, "② 症状", "（板书原话）心前区剧痛持续2h，含服硝酸甘油无效等", "#fef5e3", "#d97706"),
+        (112, "③ 体征", "（教学补充）右锁骨上质硬淋巴结；肝掌/蜘蛛痣/蛙腹等", "#eff6ff", "#2563eb"),
+        (160, "④ 既往史等", "（教学补充）慢性病史、家族史、个人危险因素", "#f5f3ff", "#7c3aed"),
+        (208, "⑤ 辅助检查", "（教学补充）12导联ECG、hs-cTn动态、影像与化验异常", "#fef2f2", "#dc2626"),
     ]
     rows_svg = "".join(
         f'<rect x="336" y="{y}" width="108" height="34" rx="7" fill="{bg}" stroke="{bd}" stroke-width="1.4"/>'
@@ -129,9 +129,10 @@ def build_html(data: dict) -> str:
         qa_blocks = []
         for q in c["questions"]:
             pts = "".join(f"<li>{fmt_rich(p)}</li>" for p in q["points"])
+            extra_cls = " case-q6" if c["id"] == "case-dm" and q["qnum"] == "问题 6" else ""
             qa_blocks.append(
                 f"""
-                <div class="qa-item">
+                <div class="qa-item{extra_cls}">
                   <div class="qa-title"><span class="tag tag-teal">{esc(q["qnum"])}</span> {esc(q["qtext"])}</div>
                   <div class="qa-ans">{fmt_rich(q["answer"])}</div>
                   <div class="qa-meta-grid">
@@ -154,7 +155,7 @@ def build_html(data: dict) -> str:
                 for row in mt["rows"]
             )
             ami_tbl = (
-                f'<div class="sub-table-wrap"><h4>心肌梗死 8 大评估手段与方法优缺点对比总表（问题 5）</h4>'
+                f'<div class="sub-table-wrap"><h4>心肌梗死 9 大评估手段与方法优缺点对比总表（问题 5）</h4>'
                 f'<table class="data-table"><thead><tr>{ths}</tr></thead><tbody>{trs}</tbody></table></div>'
             )
 
@@ -438,8 +439,11 @@ def build_html(data: dict) -> str:
     border: 0.6pt solid #d4e3df;
     vertical-align: top;
   }}
-  .data-table thead {{ display: table-header-group; }}
-  .data-table tr, .mini-table tr {{ break-inside: avoid; }}
+  .data-table thead, .mini-table thead {{ display: table-header-group; }}
+  .data-table tr, .mini-table tr {{ break-inside: avoid; page-break-inside: avoid; }}
+  .sub-table-wrap h4 {{ break-after: avoid; page-break-after: avoid; }}
+  .qa-item {{ break-inside: auto; }}
+  .qa-item.case-q6 {{ break-before: page; page-break-before: always; }}
   .data-table tbody tr:nth-child(even) {{ background: #f8fcfb; }}
   .bad-cell {{ background: #fff7f7; }}
   .bad-cell b {{ color: #dc2626; }}
@@ -622,19 +626,19 @@ def build_html(data: dict) -> str:
       <div class="cover-stats">
         <div class="cover-stat"><b>8 套</b><span>考场万能解题公式</span></div>
         <div class="cover-stat"><b>4 大</b><span>课堂真题深度全拆解</span></div>
-        <div class="cover-stat"><b>6 张</b><span>跨章节临床速查总表</span></div>
+        <div class="cover-stat"><b>9 大</b><span>AMI 评估手段全对比</span></div>
         <div class="cover-stat"><b>14 + 18</b><span>易错快答 + 考前自检</span></div>
       </div>
 
       <div class="cover-toc">
-        <h3>📑 手册结构导航（与在线复习站 cases.html 100% 同步）</h3>
+        <h3>📑 手册结构导航（核心文字与在线站 cases.html 同步；PDF 印制精选原图，网页含更多原图灯箱）</h3>
         <div class="toc-grid">
-          <div class="toc-row"><b>模块 01</b><span>考场 8 大万能公式（含老师板书五维框架图）</span></div>
+          <div class="toc-row"><b>模块 01</b><span>考场 8 大万能公式（含板书五维框架图）</span></div>
           <div class="toc-row"><b>模块 02-1</b><span>案例一：原发性支气管肺癌（含胸片原图）</span></div>
-          <div class="toc-row"><b>模块 02-2</b><span>案例二：2型糖尿病（含原PPT多处勘误）</span></div>
+          <div class="toc-row"><b>模块 02-2</b><span>案例二：2型糖尿病（含补录主诉体检原图）</span></div>
           <div class="toc-row"><b>模块 02-3</b><span>案例三：乙肝后肝硬化失代偿期（8问大满贯）</span></div>
-          <div class="toc-row"><b>模块 02-4</b><span>案例四：急性心肌梗死（含板书原图 + 8大评估表）</span></div>
-          <div class="toc-row"><b>模块 03</b><span>跨章节 6 张高频知识点与检验危急值速查总表</span></div>
+          <div class="toc-row"><b>模块 02-4</b><span>案例四：急性心肌梗死（含板书原图 + 9大评估表）</span></div>
+          <div class="toc-row"><b>模块 03</b><span>跨章节 6 张高频知识点与检验参考速查表</span></div>
           <div class="toc-row"><b>模块 04</b><span>期末考场拿分技巧、保底策略与错别字禁区</span></div>
           <div class="toc-row"><b>模块 05</b><span>14 组易错对比快问快答 + 18 条考前自检清单</span></div>
         </div>
