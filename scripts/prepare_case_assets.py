@@ -19,6 +19,7 @@ TARGETS = [
     ("06_dm_hpi.jpg", "dm_hpi", (0.03, 0.17, 0.94, 0.84), 1200),
     ("08_dm_labs.jpg", "dm_labs", (0.17, 0.36, 0.85, 0.94), 1200),
     ("09_dm_nursing_problems.jpg", "dm_problems", (0.22, 0.25, 0.87, 0.74), 1200),
+    ("11_dm_cc_pe_REAL.jpg", "dm_cc_pe", (0.0, 0.27, 0.58, 0.84), 1200),
     ("13_liver_general_short.jpg", "liver_short", (0.50, 0.64, 0.84, 0.98), 1100),
     ("14_liver_general_full_hpi1.jpg", "liver_full", (0.20, 0.22, 0.95, 0.87), 1200),
     ("15_liver_hpi2.jpg", "liver_hpi2", (0.24, 0.24, 0.85, 0.80), 1200),
