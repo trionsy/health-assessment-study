@@ -1071,6 +1071,7 @@
             <button class="btn btn-lg btn-hero-ghost" data-action="switch-view" data-view="cram" type="button">🩺 考前救命总表</button>
             <button class="btn btn-lg btn-hero-ghost" data-action="goto-wrong-book" type="button">🔥 错题专项清零 (${stats.wrongCount})</button>
             <button class="btn btn-lg btn-hero-ghost" data-action="open-exam-modal" type="button">📝 开启模拟自测</button>
+            <a class="btn btn-lg btn-hero-cases" href="cases.html">📋 期末大题·案例冲刺 →</a>
           </div>
         </div>
         <div class="hero-progress-box">
@@ -1109,6 +1110,23 @@
           <div class="stat-icon amber">★</div>
           <div><strong>${stats.favCount}</strong><small>收藏夹（点击直达 →）</small></div>
         </button>
+      </section>
+
+      <section class="cases-promo-banner" aria-label="期末大题与案例分析冲刺专区">
+        <div class="cases-promo-body">
+          <div class="cases-promo-badges">
+            <span class="badge badge-high">NEW · 课堂真题同步</span>
+            <span class="badge badge-type">8大万能公式</span>
+            <span class="badge badge-medium">4大真题全拆解</span>
+            <span class="badge badge-type">含可打印PDF手册</span>
+          </div>
+          <h3>📋 期末大题 · 案例分析冲刺专区（肺癌 / 糖尿病 / 乙肝肝硬化 / 急性心梗）</h3>
+          <p>完整收录老师当堂板书「初步诊断→诊断依据五维框架」、8大考场万能公式、原PPT勘误纠偏、6张高频速查表、14组易错快问快答，支持背诵挖空自测与出版级 A4 PDF 下载。</p>
+        </div>
+        <div class="cases-promo-actions">
+          <a class="btn btn-primary" href="cases.html">🚀 进入案例大题专区 →</a>
+          <a class="btn btn-ghost" href="assets/downloads/健康评估_期末大题案例分析冲刺手册.pdf" download="健康评估_期末大题案例分析冲刺手册.pdf">⬇ 下载打印版 PDF</a>
+        </div>
       </section>
 
       <div class="section-header">

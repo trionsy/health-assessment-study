@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f766e">
+  <meta name="description" content="《健康评估》期末大题·案例分析冲刺专区：8大万能解题公式、4大课堂真题全拆解、6张跨章节速查总表、考场拿分技巧、14组易错快问快答与可打印PDF手册。">
+  <title>期末大题 · 案例分析冲刺 — 《健康评估》复习站</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="cases.css">
+</head>
+<body class="cases-page">
+  <a class="skip-link" href="#casesMain">跳到主要内容</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="shell header-bar cases-header-bar">
+      <a class="brand" href="index.html" aria-label="返回健康评估主站">
+        <span class="brand-mark" aria-hidden="true">✚</span>
+        <span class="brand-text">
+          <strong>健康评估 · 大题冲刺</strong>
+          <small>期末案例分析 · 万能公式与真题全拆解</small>
+        </span>
+      </a>
+
+      <nav class="primary-nav cases-nav" aria-label="大题专区快捷导航">
+        <a class="nav-tab" href="index.html">
+          <span class="nav-idx">←</span><span>返回刷题主站</span>
+        </a>
+        <a class="nav-tab active" href="#sec-formulas">
+          <span class="nav-idx">01</span><span>万能公式</span>
+        </a>
+        <a class="nav-tab" href="#sec-cases">
+          <span class="nav-idx">02</span><span>四大真题</span>
+        </a>
+        <a class="nav-tab" href="#sec-tables">
+          <span class="nav-idx">03</span><span>速查总表</span>
+        </a>
+        <a class="nav-tab" href="#sec-tips">
+          <span class="nav-idx">04</span><span>拿分秘籍</span>
+        </a>
+        <a class="nav-tab" href="#sec-drills">
+          <span class="nav-idx">05</span><span>易错快答</span>
+        </a>
+      </nav>
+
+      <div class="header-actions cases-header-actions">
+        <button class="btn btn-sm btn-cloze" id="clozeToggleBtn" type="button" aria-pressed="false" title="一键遮挡所有采分关键词进行背诵自测">
+          👁 背诵挖空：关
+        </button>
+        <a class="btn btn-sm btn-primary" id="pdfDownloadBtn" href="assets/downloads/健康评估_期末大题案例分析冲刺手册.pdf" download="健康评估_期末大题案例分析冲刺手册.pdf" title="下载出版级A4双面打印版PDF手册">
+          ⬇ 下载 PDF 手册
+        </a>
+        <button class="btn btn-ghost btn-sm" id="printBtn" type="button" title="直接打印本页">
+          🖨 打印
+        </button>
+        <button class="btn btn-ghost btn-sm" id="headerCollapseBtn" type="button" aria-expanded="true" title="一键收起/展开顶部导航栏">
+          <span class="collapse-chevron" aria-hidden="true">▲</span>
+          <span class="collapse-label">收起顶部</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="header-collapsed-bar shell" id="headerCollapsedBar" aria-hidden="true">
+      <span class="collapsed-brand">✚ <strong>大题冲刺</strong></span>
+      <div class="collapsed-tabs">
+        <a class="mini-tab" href="index.html">← 主站</a>
+        <a class="mini-tab" href="#sec-formulas">公式</a>
+        <a class="mini-tab" href="#sec-cases">真题</a>
+        <a class="mini-tab" href="#sec-tables">速查表</a>
+        <a class="mini-tab" href="#sec-tips">拿分</a>
+        <a class="mini-tab" href="#sec-drills">快答</a>
+      </div>
+      <div class="collapsed-right">
+        <button class="btn btn-xs btn-cloze" id="clozeToggleMiniBtn" type="button">👁 挖空：关</button>
+        <a class="btn btn-xs btn-primary" href="assets/downloads/健康评估_期末大题案例分析冲刺手册.pdf" download="健康评估_期末大题案例分析冲刺手册.pdf">⬇ PDF</a>
+        <button class="btn btn-ghost btn-xs" id="headerExpandBtn" type="button">▼ 展开</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="shell cases-toolbar-wrap">
+    <div class="cases-toolbar-head">
+      <div class="toolbar-left">
+        <button class="btn btn-sm btn-outline-teal" id="sidebarToggleBtn" type="button" aria-expanded="true">
+          ☰ 收起左侧目录
+        </button>
+        <button class="btn btn-sm btn-ghost" id="filterToggleBtn" type="button" aria-expanded="true">
+          🔍 收起搜索筛选
+        </button>
+        <span class="toolbar-stat" id="checklistStatBadge">自检进度：0 / 18</span>
+      </div>
+      <div class="toolbar-right">
+        <button class="btn btn-xs btn-ghost" id="revealAllClozeBtn" type="button" hidden>全部揭晓</button>
+        <button class="btn btn-xs btn-ghost" id="maskAllClozeBtn" type="button" hidden>全部遮挡</button>
+      </div>
+    </div>
+
+    <div class="cases-filter-bar" id="casesFilterBar">
+      <div class="search-box">
+        <span class="search-icon" aria-hidden="true">🔎</span>
+        <input id="casesSearchInput" type="search" placeholder="搜关键词：如 主诉、锁骨上淋巴结、25.0、大三阳、五维框架、胆碱酯酶、Killip..." autocomplete="off">
+        <button class="search-clear" id="searchClearBtn" type="button" hidden aria-label="清空搜索">✕</button>
+      </div>
+      <div class="filter-pills" id="sectionFilterPills" role="group" aria-label="按模块筛选">
+        <button class="pill active" data-filter="all" type="button">全部模块</button>
+        <button class="pill" data-filter="formulas" type="button">万能公式 (8)</button>
+        <button class="pill" data-filter="cases" type="button">四大真题 (4)</button>
+        <button class="pill" data-filter="tables" type="button">速查总表 (6)</button>
+        <button class="pill" data-filter="tips" type="button">考场拿分</button>
+        <button class="pill" data-filter="drills" type="button">易错快答 (14)</button>
+        <button class="pill" data-filter="checklist" type="button">自检清单 (18)</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="shell cases-layout" id="casesLayout">
+    <aside class="cases-sidebar" id="casesSidebar" aria-label="页面目录导航">
+      <div class="sidebar-inner">
+        <div class="sidebar-card">
+          <div class="sidebar-title">
+            <span>📑 冲刺目录</span>
+            <button class="btn btn-xs btn-ghost" id="sidebarCloseInnerBtn" type="button" title="收起目录">✕</button>
+          </div>
+          <nav class="toc-nav" id="tocNav"></nav>
+        </div>
+
+        <div class="sidebar-card sidebar-progress-card">
+          <div class="sidebar-title"><span>✅ 考前自检进度</span><strong id="sidebarPct">0%</strong></div>
+          <div class="mini-progress-track"><i id="sidebarProgressBar" style="width:0%"></i></div>
+          <p class="sidebar-hint">勾选项自动保存在本地浏览器，考前清零全部 18 项即可稳过案例大题！</p>
+          <a class="btn btn-sm btn-primary btn-block" href="assets/downloads/健康评估_期末大题案例分析冲刺手册.pdf" download="健康评估_期末大题案例分析冲刺手册.pdf">
+            📄 下载打印版 PDF 手册
+          </a>
+        </div>
+      </div>
+    </aside>
+
+    <main id="casesMain" class="cases-main" tabindex="-1"></main>
+  </div>
+
+  <footer class="shell site-footer">
+    <span>✚ 《健康评估》期末大题 · 案例分析冲刺专区（数据与打印版 PDF 100% 同步）</span>
+    <span><a href="index.html">返回主站 801 题刷题工作台 →</a></span>
+  </footer>
+
+  <!-- 原图高清灯箱 -->
+  <div id="caseLightbox" class="case-lightbox" hidden role="dialog" aria-modal="true" aria-label="课堂原图高清预览">
+    <div class="lightbox-backdrop" data-close-lightbox></div>
+    <div class="lightbox-panel">
+      <div class="lightbox-head">
+        <strong id="lightboxCaption">原图预览</strong>
+        <button class="btn btn-sm btn-ghost lightbox-close" type="button" data-close-lightbox>✕ 关闭 (ESC)</button>
+      </div>
+      <div class="lightbox-body">
+        <img id="lightboxImg" src="" alt="课堂原图">
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data/cases_data.js"></script>
+  <script src="cases.js"></script>
+</body>
+</html>

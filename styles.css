@@ -3334,3 +3334,72 @@ body.is-practice-view .site-footer {
     font-size: 10.5pt;
   }
 }
+
+
+/* ==========================================================================
+   案例大题专区入口样式（与主站护眼色板和谐衔接）
+   ========================================================================== */
+.nav-tab-cases {
+  border: 1px solid var(--accent-border);
+  background: var(--accent-light);
+  color: #92400e;
+}
+.nav-tab-cases:hover {
+  background: #fdecc8;
+  color: #78350f;
+}
+.mini-tab-cases {
+  background: var(--accent-light);
+  color: #92400e;
+  font-weight: 700;
+}
+.btn-hero-cases {
+  background: #fef3c7;
+  color: #78350f;
+  border: 1px solid #fcd34d;
+  font-weight: 700;
+}
+.btn-hero-cases:hover {
+  background: #fde68a;
+}
+.cases-promo-banner {
+  margin: 18px 0 22px;
+  padding: 18px 22px;
+  background: linear-gradient(135deg, #effaf8 0%, #fffdf5 100%);
+  border: 1px solid var(--primary-border);
+  border-left: 5px solid var(--primary);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+.cases-promo-body {
+  flex: 1;
+  min-width: 280px;
+}
+.cases-promo-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+.cases-promo-body h3 {
+  font-size: 17.5px;
+  margin: 0 0 6px;
+  color: var(--ink);
+}
+.cases-promo-body p {
+  margin: 0;
+  font-size: 13.8px;
+  color: var(--ink-secondary);
+  line-height: 1.6;
+}
+.cases-promo-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  flex-shrink: 0;
+}
